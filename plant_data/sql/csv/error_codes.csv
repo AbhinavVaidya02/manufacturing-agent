@@ -1,0 +1,23 @@
+model,error_code,severity,title
+HX-450,E101,critical,Spindle temperature high
+HX-450,E102,warning,Spindle vibration high
+HX-450,E103,critical,Coolant pressure low
+HX-450,E104,warning,Axis motor overload
+HX-450,E105,warning,Tool changer timeout
+HX-450,E106,info,Way lubrication level low
+RS-37,A201,critical,Discharge air temperature high
+RS-37,A202,warning,Discharge pressure low
+RS-37,A203,warning,Motor current high
+RS-37,A204,info,Service interval due
+IM-220,H301,critical,Hydraulic oil temperature high
+IM-220,H302,critical,Barrel temperature deviation
+IM-220,H303,warning,Injection pressure low
+IM-220,H304,warning,Mould protection triggered
+CP-80,P401,warning,Bearing vibration high
+CP-80,P402,critical,Bearing temperature high
+CP-80,P403,critical,Discharge pressure low
+CP-80,P404,warning,Seal leak detected
+BC-600,C501,warning,Motor current high
+BC-600,C502,warning,Belt speed low (slip)
+BC-600,C503,critical,Gearbox temperature high
+BC-600,C504,critical,Emergency pull cord activated

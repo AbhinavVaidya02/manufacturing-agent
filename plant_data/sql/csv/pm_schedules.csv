@@ -1,0 +1,55 @@
+schedule_id,machine_id,task,interval_days,last_done_on,next_due_on
+1,CNC-01,Check coolant level and concentration,7,2026-12-08,2026-12-15
+2,CNC-01,Clean coolant filter,30,2026-11-30,2026-12-30
+3,CNC-01,Inspect spindle drive belt tension,90,2026-10-18,2027-01-16
+4,CNC-01,Spindle vibration analysis,180,2026-08-14,2027-02-10
+5,CNC-01,Replace way lubrication filter,365,2026-02-24,2027-02-24
+6,CNC-02,Check coolant level and concentration,7,2026-12-13,2026-12-20
+7,CNC-02,Clean coolant filter,30,2026-11-19,2026-12-19
+8,CNC-02,Inspect spindle drive belt tension,90,2026-08-11,2026-11-09
+9,CNC-02,Spindle vibration analysis,180,2026-08-29,2027-02-25
+10,CNC-02,Replace way lubrication filter,365,2026-10-21,2027-10-21
+11,CNC-03,Check coolant level and concentration,7,2026-12-08,2026-12-15
+12,CNC-03,Clean coolant filter,30,2026-12-03,2027-01-02
+13,CNC-03,Inspect spindle drive belt tension,90,2026-10-07,2027-01-05
+14,CNC-03,Spindle vibration analysis,180,2026-07-16,2027-01-12
+15,CNC-03,Replace way lubrication filter,365,2026-04-12,2027-04-12
+16,CMP-01,Drain condensate and check oil level,7,2026-12-12,2026-12-19
+17,CMP-01,Clean cooler fins and intake filter,30,2026-10-25,2026-11-24
+18,CMP-01,Replace oil filter,180,2026-09-02,2027-03-01
+19,CMP-01,Replace oil and separator element,365,2026-03-03,2027-03-03
+20,CMP-02,Drain condensate and check oil level,7,2026-12-13,2026-12-20
+21,CMP-02,Clean cooler fins and intake filter,30,2026-12-05,2027-01-04
+22,CMP-02,Replace oil filter,180,2026-11-30,2027-05-29
+23,CMP-02,Replace oil and separator element,365,2026-07-24,2027-07-24
+24,IMM-01,Check hydraulic oil level and hoses,7,2026-12-09,2026-12-16
+25,IMM-01,Clean cooling water strainer,30,2026-12-01,2026-12-31
+26,IMM-01,Grease toggle joints,30,2026-12-11,2027-01-10
+27,IMM-01,Descale hydraulic oil cooler,180,2026-08-19,2027-02-15
+28,IMM-01,Hydraulic oil analysis,180,2026-06-28,2026-12-25
+29,IMM-02,Check hydraulic oil level and hoses,7,2026-12-07,2026-12-14
+30,IMM-02,Clean cooling water strainer,30,2026-12-10,2027-01-09
+31,IMM-02,Grease toggle joints,30,2026-11-22,2026-12-22
+32,IMM-02,Descale hydraulic oil cooler,180,2026-11-25,2027-05-24
+33,IMM-02,Hydraulic oil analysis,180,2026-06-19,2026-12-16
+34,IMM-03,Check hydraulic oil level and hoses,7,2026-12-12,2026-12-19
+35,IMM-03,Clean cooling water strainer,30,2026-11-17,2026-12-17
+36,IMM-03,Grease toggle joints,30,2026-12-07,2027-01-06
+37,IMM-03,Descale hydraulic oil cooler,180,2026-04-25,2026-10-22
+38,IMM-03,Hydraulic oil analysis,180,2026-08-22,2027-02-18
+39,PMP-01,Visual leak and noise check,7,2026-12-07,2026-12-14
+40,PMP-01,Clean suction strainer,30,2026-12-05,2027-01-04
+41,PMP-01,Grease bearings (12 g each),90,2026-11-12,2027-02-10
+42,PMP-01,Coupling alignment check,180,2026-07-22,2027-01-18
+43,PMP-02,Visual leak and noise check,7,2026-12-13,2026-12-20
+44,PMP-02,Clean suction strainer,30,2026-12-01,2026-12-31
+45,PMP-02,Grease bearings (12 g each),90,2026-10-31,2027-01-29
+46,PMP-02,Coupling alignment check,180,2026-06-17,2026-12-14
+47,CNV-01,Check belt tracking and pull cords,7,2026-12-07,2026-12-14
+48,CNV-01,Inspect rollers and belt joints,30,2026-11-27,2026-12-27
+49,CNV-01,Check gearbox oil level,90,2026-11-09,2027-02-07
+50,CNV-01,Change gearbox oil,365,2026-05-31,2027-05-31
+51,CNV-02,Check belt tracking and pull cords,7,2026-12-11,2026-12-18
+52,CNV-02,Inspect rollers and belt joints,30,2026-11-28,2026-12-28
+53,CNV-02,Check gearbox oil level,90,2026-09-25,2026-12-24
+54,CNV-02,Change gearbox oil,365,2026-01-14,2027-01-14

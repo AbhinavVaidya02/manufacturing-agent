@@ -1,0 +1,27 @@
+document_id,document_type,title,model,machine_id,file_path
+MAN-HX-450,manual,HX-450 CNC vertical machining centre - Operation and Maintenance Manual,HX-450,,documents/manuals/MAN-HX-450.pdf
+SET-HX-450,setup_guide,HX-450 CNC vertical machining centre - Installation and Setup Guide,HX-450,,documents/setup_guides/SET-HX-450.pdf
+MAN-RS-37,manual,RS-37 Rotary screw air compressor - Operation and Maintenance Manual,RS-37,,documents/manuals/MAN-RS-37.pdf
+SET-RS-37,setup_guide,RS-37 Rotary screw air compressor - Installation and Setup Guide,RS-37,,documents/setup_guides/SET-RS-37.pdf
+MAN-IM-220,manual,IM-220 Injection moulding machine - Operation and Maintenance Manual,IM-220,,documents/manuals/MAN-IM-220.pdf
+SET-IM-220,setup_guide,IM-220 Injection moulding machine - Installation and Setup Guide,IM-220,,documents/setup_guides/SET-IM-220.pdf
+MAN-CP-80,manual,CP-80 Centrifugal process water pump - Operation and Maintenance Manual,CP-80,,documents/manuals/MAN-CP-80.pdf
+SET-CP-80,setup_guide,CP-80 Centrifugal process water pump - Installation and Setup Guide,CP-80,,documents/setup_guides/SET-CP-80.pdf
+MAN-BC-600,manual,BC-600 Belt conveyor - Operation and Maintenance Manual,BC-600,,documents/manuals/MAN-BC-600.pdf
+SET-BC-600,setup_guide,BC-600 Belt conveyor - Installation and Setup Guide,BC-600,,documents/setup_guides/SET-BC-600.pdf
+RCA-2025-001,rca_report,Root Cause Analysis: PMP-01 - Bearing vibration high,CP-80,PMP-01,documents/rca_reports/RCA-2025-001_PMP-01.docx
+RCA-2025-002,rca_report,Root Cause Analysis: CNV-01 - Motor current high,BC-600,CNV-01,documents/rca_reports/RCA-2025-002_CNV-01.docx
+RCA-2025-003,rca_report,Root Cause Analysis: IMM-01 - Hydraulic oil temperature high,IM-220,IMM-01,documents/rca_reports/RCA-2025-003_IMM-01.docx
+RCA-2026-004,rca_report,Root Cause Analysis: CNC-01 - Coolant pressure low,HX-450,CNC-01,documents/rca_reports/RCA-2026-004_CNC-01.docx
+RCA-2026-005,rca_report,Root Cause Analysis: CMP-01 - Discharge air temperature high,RS-37,CMP-01,documents/rca_reports/RCA-2026-005_CMP-01.docx
+RCA-2026-006,rca_report,Root Cause Analysis: IMM-02 - Barrel temperature deviation,IM-220,IMM-02,documents/rca_reports/RCA-2026-006_IMM-02.docx
+RCA-2026-007,rca_report,Root Cause Analysis: PMP-02 - Seal leak detected,CP-80,PMP-02,documents/rca_reports/RCA-2026-007_PMP-02.docx
+RCA-2026-008,rca_report,Root Cause Analysis: CNC-02 - Spindle vibration high,HX-450,CNC-02,documents/rca_reports/RCA-2026-008_CNC-02.docx
+RCA-2026-009,rca_report,Root Cause Analysis: CMP-02 - Motor current high,RS-37,CMP-02,documents/rca_reports/RCA-2026-009_CMP-02.docx
+RCA-2026-010,rca_report,Root Cause Analysis: IMM-03 - Injection pressure low,IM-220,IMM-03,documents/rca_reports/RCA-2026-010_IMM-03.docx
+RCA-2026-011,rca_report,Root Cause Analysis: CNC-01 - Spindle temperature high,HX-450,CNC-01,documents/rca_reports/RCA-2026-011_CNC-01.docx
+RCA-2026-012,rca_report,Root Cause Analysis: IMM-01 - Hydraulic oil temperature high,IM-220,IMM-01,documents/rca_reports/RCA-2026-012_IMM-01.docx
+RCA-2026-013,rca_report,Root Cause Analysis: PMP-01 - Bearing vibration high,CP-80,PMP-01,documents/rca_reports/RCA-2026-013_PMP-01.docx
+SOP-001,sop,Lockout/Tagout for Machine Maintenance,,,documents/sops/SOP-001.docx
+SOP-002,sop,Alarm Response and Escalation,,,documents/sops/SOP-002.docx
+SOP-003,sop,Shift Handover,,,documents/sops/SOP-003.docx

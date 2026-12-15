@@ -1,0 +1,72 @@
+work_order_id,machine_id,order_type,opened_at,closed_at,technician_id,problem,action_taken,parts_used,downtime_hours,rca_id,status
+WO-00001,PMP-01,corrective,2025-09-18 14:10:00,2025-09-18 20:10:00,EMP001,P401 Bearing vibration high,Realigned coupling to 0.03 mm and replaced the coupling insert.,Coupling insert CI-95,6,RCA-2025-001,closed
+WO-00002,CNV-01,corrective,2025-11-04 09:35:00,2025-11-04 12:35:00,EMP002,C501 Motor current high,Replaced the roller and fitted a drip guard above the return side.,Return roller RR-600,3,RCA-2025-002,closed
+WO-00003,IMM-01,corrective,2025-12-12 16:20:00,2025-12-13 01:20:00,EMP003,H301 Hydraulic oil temperature high,"Descaled the cooler, cleaned the water strainer and added monthly water testing.",Cooler gasket set OCG-22,9,RCA-2025-003,closed
+WO-00004,CNV-02,preventive,2026-01-14 15:00:00,2026-01-14 16:00:00,EMP001,Change gearbox oil,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00005,CNC-01,corrective,2026-01-22 11:05:00,2026-01-22 15:05:00,EMP004,E103 Coolant pressure low,Replaced the filter element and added the filter to the shift handover checklist.,Filter element CF-40,4,RCA-2026-004,closed
+WO-00006,CMP-01,corrective,2026-02-09 13:45:00,2026-02-09 20:45:00,EMP005,A201 Discharge air temperature high,Cleaned the cooler and fitted an intake pre-filter screen.,Pre-filter screen PF-37,7,RCA-2026-005,closed
+WO-00007,CNC-01,preventive,2026-02-24 10:00:00,2026-02-24 11:00:00,EMP002,Replace way lubrication filter,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00008,CMP-01,preventive,2026-03-03 09:00:00,2026-03-03 10:00:00,EMP008,Replace oil and separator element,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00009,IMM-02,corrective,2026-03-17 07:50:00,2026-03-17 12:50:00,EMP006,H302 Barrel temperature deviation,Replaced the thermocouple and rerouted the cable with a protective sleeve.,Thermocouple TC-J-50,5,RCA-2026-006,closed
+WO-00010,CNC-03,corrective,2026-04-08 15:30:00,2026-04-08 17:30:00,EMP007,E105 Tool changer timeout,Tightened and reset the switch gap.,None,2,,closed
+WO-00011,CNC-03,preventive,2026-04-12 12:00:00,2026-04-12 13:00:00,EMP006,Replace way lubrication filter,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00012,IMM-03,preventive,2026-04-25 14:00:00,2026-04-25 15:00:00,EMP002,Descale hydraulic oil cooler,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00013,PMP-02,corrective,2026-05-14 03:15:00,2026-05-14 11:15:00,EMP008,P404 Seal leak detected,Replaced the seal and added a valve-position check to the restart procedure.,Mechanical seal MS-80,8,RCA-2026-007,closed
+WO-00014,CNV-01,preventive,2026-05-31 09:00:00,2026-05-31 10:00:00,EMP004,Change gearbox oil,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00015,CNC-02,corrective,2026-06-11 10:40:00,2026-06-11 20:40:00,EMP001,E102 Spindle vibration high,"Replaced the belt, set tension and re-ran vibration analysis.",Spindle belt SB-450,10,RCA-2026-008,closed
+WO-00016,PMP-02,preventive,2026-06-17 15:00:00,2026-06-17 16:00:00,EMP003,Coupling alignment check,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00017,IMM-02,preventive,2026-06-19 09:00:00,2026-06-19 10:00:00,EMP001,Hydraulic oil analysis,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00018,IMM-01,preventive,2026-06-28 13:00:00,2026-06-28 14:00:00,EMP008,Hydraulic oil analysis,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00019,CNV-02,corrective,2026-07-02 12:00:00,2026-07-02 14:00:00,EMP002,C502 Belt speed low (slip),Re-tensioned the belt and fitted lock nuts to the take-up screws.,Lock nuts M16,2,,closed
+WO-00020,CNC-03,preventive,2026-07-16 13:00:00,2026-07-16 14:00:00,EMP007,Spindle vibration analysis,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00021,PMP-01,preventive,2026-07-22 16:00:00,2026-07-22 17:00:00,EMP006,Coupling alignment check,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00022,CMP-02,preventive,2026-07-24 15:00:00,2026-07-24 16:00:00,EMP003,Replace oil and separator element,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00023,CMP-02,corrective,2026-07-28 17:25:00,2026-07-28 23:25:00,EMP003,A203 Motor current high,Replaced the separator element and oil.,Separator element SE-37,6,RCA-2026-009,closed
+WO-00024,CNC-02,preventive,2026-08-11 14:00:00,2026-08-11 15:00:00,EMP002,Inspect spindle drive belt tension,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00025,CNC-01,preventive,2026-08-14 16:00:00,2026-08-14 17:00:00,EMP006,Spindle vibration analysis,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00026,IMM-01,preventive,2026-08-19 11:00:00,2026-08-19 12:00:00,EMP006,Descale hydraulic oil cooler,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00027,IMM-03,corrective,2026-08-19 14:55:00,2026-08-20 01:55:00,EMP004,H303 Injection pressure low,Replaced the seal kit and topped up hydraulic oil.,Seal kit ISK-220,11,RCA-2026-010,closed
+WO-00028,IMM-03,preventive,2026-08-22 10:00:00,2026-08-22 11:00:00,EMP004,Hydraulic oil analysis,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00029,CNC-02,preventive,2026-08-29 16:00:00,2026-08-29 17:00:00,EMP001,Spindle vibration analysis,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00030,CMP-01,preventive,2026-09-02 13:00:00,2026-09-02 14:00:00,EMP006,Replace oil filter,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00031,CNV-02,preventive,2026-09-25 10:00:00,2026-09-25 11:00:00,EMP005,Check gearbox oil level,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00032,CNC-01,corrective,2026-09-30 09:20:00,2026-09-30 21:20:00,EMP005,E101 Spindle temperature high,Replaced the fan and cleaned the air filter. Bearings checked and found serviceable.,Cooling fan FN-120,12,RCA-2026-011,closed
+WO-00033,CNC-03,preventive,2026-10-07 15:00:00,2026-10-07 16:00:00,EMP006,Inspect spindle drive belt tension,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00034,CNC-01,preventive,2026-10-18 09:00:00,2026-10-18 10:00:00,EMP003,Inspect spindle drive belt tension,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00035,CNC-02,preventive,2026-10-21 09:00:00,2026-10-21 10:00:00,EMP004,Replace way lubrication filter,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00036,IMM-01,corrective,2026-10-21 15:10:00,2026-10-21 21:10:00,EMP006,H301 Hydraulic oil temperature high,Cleaned the strainer and moved strainer cleaning from 60 to 30 days.,Strainer mesh SM-25,6,RCA-2026-012,closed
+WO-00037,CMP-01,preventive,2026-10-25 16:00:00,2026-10-25 17:00:00,EMP007,Clean cooler fins and intake filter,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00038,PMP-02,preventive,2026-10-31 14:00:00,2026-10-31 15:00:00,EMP006,Grease bearings (12 g each),Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00039,PMP-01,corrective,2026-11-06 08:45:00,2026-11-06 13:45:00,EMP007,P401 Bearing vibration high,Replaced both bearings and realigned the coupling.,Bearing 6308-2Z x2,5,RCA-2026-013,closed
+WO-00040,CNV-01,preventive,2026-11-09 11:00:00,2026-11-09 12:00:00,EMP006,Check gearbox oil level,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00041,PMP-01,preventive,2026-11-12 15:00:00,2026-11-12 16:00:00,EMP005,Grease bearings (12 g each),Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00042,IMM-03,preventive,2026-11-17 15:00:00,2026-11-17 16:00:00,EMP008,Clean cooling water strainer,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00043,CNC-02,preventive,2026-11-19 13:00:00,2026-11-19 14:00:00,EMP004,Clean coolant filter,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00044,IMM-02,preventive,2026-11-22 14:00:00,2026-11-22 15:00:00,EMP004,Grease toggle joints,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00045,CNV-01,corrective,2026-11-24 11:30:00,2026-11-24 13:30:00,EMP008,C501 Motor current high,Replaced the rollers and extended the drip guard.,Return roller RR-600 x2,2,,closed
+WO-00046,IMM-02,preventive,2026-11-25 13:00:00,2026-11-25 14:00:00,EMP001,Descale hydraulic oil cooler,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00047,CNV-01,preventive,2026-11-27 12:00:00,2026-11-27 13:00:00,EMP002,Inspect rollers and belt joints,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00048,CNV-02,preventive,2026-11-28 12:00:00,2026-11-28 13:00:00,EMP004,Inspect rollers and belt joints,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00049,CMP-02,preventive,2026-11-30 09:00:00,2026-11-30 10:00:00,EMP003,Replace oil filter,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00050,CNC-01,preventive,2026-11-30 15:00:00,2026-11-30 16:00:00,EMP002,Clean coolant filter,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00051,IMM-01,preventive,2026-12-01 09:00:00,2026-12-01 10:00:00,EMP006,Clean cooling water strainer,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00052,PMP-02,preventive,2026-12-01 10:00:00,2026-12-01 11:00:00,EMP003,Clean suction strainer,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00053,CNC-03,preventive,2026-12-03 15:00:00,2026-12-03 16:00:00,EMP006,Clean coolant filter,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00054,CMP-02,preventive,2026-12-05 14:00:00,2026-12-05 15:00:00,EMP008,Clean cooler fins and intake filter,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00055,PMP-01,preventive,2026-12-05 14:00:00,2026-12-05 15:00:00,EMP003,Clean suction strainer,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00056,CNV-01,preventive,2026-12-07 12:00:00,2026-12-07 13:00:00,EMP002,Check belt tracking and pull cords,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00057,IMM-03,preventive,2026-12-07 15:00:00,2026-12-07 16:00:00,EMP001,Grease toggle joints,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00058,PMP-01,preventive,2026-12-07 15:00:00,2026-12-07 16:00:00,EMP005,Visual leak and noise check,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00059,IMM-02,preventive,2026-12-07 16:00:00,2026-12-07 17:00:00,EMP007,Check hydraulic oil level and hoses,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00060,CNC-01,preventive,2026-12-08 15:00:00,2026-12-08 16:00:00,EMP007,Check coolant level and concentration,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00061,CNC-03,preventive,2026-12-08 16:00:00,2026-12-08 17:00:00,EMP008,Check coolant level and concentration,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00062,IMM-01,preventive,2026-12-09 14:00:00,2026-12-09 15:00:00,EMP007,Check hydraulic oil level and hoses,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00063,IMM-02,preventive,2026-12-10 11:00:00,2026-12-10 12:00:00,EMP007,Clean cooling water strainer,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00064,CNC-02,corrective,2026-12-11 08:00:00,,EMP002,Operator reports chatter marks and noise from spindle at high speed,,,,,open
+WO-00065,IMM-01,preventive,2026-12-11 10:00:00,2026-12-11 11:00:00,EMP005,Grease toggle joints,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00066,CNV-02,preventive,2026-12-11 10:00:00,2026-12-11 11:00:00,EMP004,Check belt tracking and pull cords,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00067,CMP-01,preventive,2026-12-12 11:00:00,2026-12-12 12:00:00,EMP002,Drain condensate and check oil level,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00068,IMM-03,preventive,2026-12-12 12:00:00,2026-12-12 13:00:00,EMP008,Check hydraulic oil level and hoses,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00069,CNC-02,preventive,2026-12-13 05:00:00,2026-12-13 06:00:00,EMP003,Check coolant level and concentration,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00070,CMP-02,preventive,2026-12-13 05:00:00,2026-12-13 06:00:00,EMP007,Drain condensate and check oil level,Completed as per schedule. No abnormality noted.,None,0,,closed
+WO-00071,PMP-02,preventive,2026-12-13 05:00:00,2026-12-13 06:00:00,EMP005,Visual leak and noise check,Completed as per schedule. No abnormality noted.,None,0,,closed

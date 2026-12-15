@@ -1,0 +1,5 @@
+shift_id,shift_name,start_time,end_time
+A,Morning,06:00,14:00
+B,Afternoon,14:00,22:00
+C,Night,22:00,06:00
+G,General,09:00,17:30

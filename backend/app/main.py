@@ -6,7 +6,9 @@ from datetime import datetime
 from typing import Literal
 
 from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import StreamingResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 from app import config, safety
@@ -16,6 +18,13 @@ from app.llm import LLMUnavailable
 logging.basicConfig(level=logging.INFO)
 log = logging.getLogger("api")
 app = FastAPI(title="Plant Knowledge Assistant")
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=config.CORS_ORIGINS,
+    allow_origin_regex=config.CORS_ORIGIN_REGEX,
+    allow_methods=["GET", "POST"],
+    allow_headers=["Content-Type"],
+)
 
 
 class Message(BaseModel):
@@ -86,3 +95,10 @@ def feedback(item: Feedback):
 @app.get("/api/health")
 def health():
     return {"gemini_keys": len(config.GEMINI_KEYS), "pinecone_key": bool(config.PINECONE_API_KEY)}
+
+
+# Must come last, so the /api routes above are matched first.
+if config.SERVE_FRONTEND:
+    if not (config.FRONTEND_DIST / "index.html").exists():
+        raise RuntimeError(f"SERVE_FRONTEND is on but {config.FRONTEND_DIST} has no build. Run: cd frontend && npm run build")
+    app.mount("/", StaticFiles(directory=config.FRONTEND_DIST, html=True), name="frontend")

@@ -7,6 +7,7 @@ import sys
 
 import psycopg
 from psycopg import sql
+from psycopg.conninfo import conninfo_to_dict, make_conninfo
 
 from app import config, safety
 
@@ -16,18 +17,25 @@ TABLES = ["departments", "shifts", "employees", "employee_private", "skills", "e
 
 
 def create_database_if_missing():
-    name = config.DATABASE["dbname"]
-    # "postgres" is the database every server has, so we connect there to create ours.
-    with psycopg.connect(**{**config.DATABASE, "dbname": "postgres"}, autocommit=True) as connection:
-        if not connection.execute("SELECT 1 FROM pg_database WHERE datname = %s", (name,)).fetchone():
-            connection.execute(sql.SQL("CREATE DATABASE {} ENCODING 'UTF8' TEMPLATE template0").format(sql.Identifier(name)))
-            print(f"Created database {name}")
+    """Local PostgreSQL: create the database named in DATABASE_URL if it is missing.
+    On a hosted database (Neon) it already exists, so any failure here is ignored."""
+    settings = conninfo_to_dict(config.DATABASE_URL)
+    name = settings.get("dbname")
+    try:
+        # "postgres" is the database every server has, so we connect there to create ours.
+        with psycopg.connect(make_conninfo(config.DATABASE_URL, dbname="postgres"), autocommit=True,
+                             connect_timeout=10) as connection:
+            if not connection.execute("SELECT 1 FROM pg_database WHERE datname = %s", (name,)).fetchone():
+                connection.execute(sql.SQL("CREATE DATABASE {} ENCODING 'UTF8' TEMPLATE template0").format(sql.Identifier(name)))
+                print(f"Created database {name}")
+    except psycopg.Error:
+        pass
 
 
 def main():
     create_database_if_missing()
     folder = config.DATA_DIR / "sql"
-    with psycopg.connect(**config.DATABASE) as connection:     # one transaction: all or nothing
+    with psycopg.connect(**config.db_connect_args()) as connection:     # one transaction: all or nothing
         exists = connection.execute("SELECT to_regclass('public.machines')").fetchone()[0]
         if exists and "--reset" not in sys.argv:
             sys.exit("Tables already exist. Run again with --reset to delete and reload them.")

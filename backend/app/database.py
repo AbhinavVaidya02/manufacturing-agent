@@ -49,7 +49,7 @@ def to_json_value(value):
 
 def run_query(sql: str, params: dict | None = None, max_rows: int = 50) -> tuple[list[str], list[list]]:
     """Return (column names, rows)."""
-    with psycopg.connect(**config.DATABASE, connect_timeout=5) as connection:
+    with psycopg.connect(**config.db_connect_args(), connect_timeout=10) as connection:
         connection.read_only = True
         with connection.cursor() as cursor:
             cursor.execute("SET ROLE agent_ro")           # drop to limited permissions

@@ -1,8 +1,11 @@
 // Talking to the backend.
 
+// Empty in local development (Vite proxies /api). On Vercel set VITE_API_URL to the Render URL.
+const API_URL = (import.meta.env.VITE_API_URL || '').replace(/\/$/, '')
+
 // Send a question and call onEvent for every live update the agents send.
 export async function askQuestion(question, history, onEvent) {
-  const response = await fetch('/api/chat', {
+  const response = await fetch(`${API_URL}/api/chat`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ question, history }),
@@ -33,7 +36,7 @@ export async function askQuestion(question, history, onEvent) {
 }
 
 export function sendFeedback(requestId, helpful) {
-  return fetch('/api/feedback', {
+  return fetch(`${API_URL}/api/feedback`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ request_id: requestId, helpful }),

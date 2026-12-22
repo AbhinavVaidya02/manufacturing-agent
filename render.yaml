@@ -1,0 +1,28 @@
+# Render Blueprint: one service serves the API and the built frontend.
+# For a separate Vercel frontend instead, see the readme (remove SERVE_FRONTEND, set CORS_ORIGINS).
+# Secrets (sync: false) are entered in the Render dashboard.
+services:
+  - type: web
+    name: plant-assistant-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r backend/requirements.txt && cd frontend && rm -rf dist && npm ci && npm run build
+    startCommand: cd backend && uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: DATABASE_URL        # Neon connection string
+        sync: false
+      - key: SERVE_FRONTEND      # backend also serves the built frontend (one URL, no Vercel)
+        value: "true"
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_FALLBACK_KEY_1
+        sync: false
+      - key: PINECONE_API_KEY
+        sync: false
+      - key: PINECONE_INDEX
+        value: plant-documents
+      - key: LOG_DIR
+        value: /tmp/logs

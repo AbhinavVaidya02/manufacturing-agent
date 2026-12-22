@@ -45,9 +45,9 @@ Open `.env` and add your keys.
 
 With Docker, from the project folder:
 
-    docker compose --env-file backend/.env up -d
+    docker compose up -d
 
-To use a PostgreSQL already on your computer instead, set `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER` and `DB_PASSWORD` in `.env`. The user must be allowed to create databases and roles (the `postgres` user is).
+To use a PostgreSQL already on your computer instead, set `DATABASE_URL` in `.env`, e.g. `postgresql://postgres:password@127.0.0.1:5432/plant` (URL-encode special characters in the password, `#` becomes `%23`). For the Docker database use `postgresql://postgres:postgres@127.0.0.1:5433/plant`. The user must be allowed to create databases and roles (the `postgres` user is).
 
 Then load the data (from `backend`):
 
@@ -121,3 +121,28 @@ A question typically makes 3 or 4 Gemini calls. A machine troubleshooting questi
 - The injection patterns catch only obvious attempts. Database permissions are the real protection.
 - Gemini's free tier may use what you send to improve Google's products. Use sample data only.
 - Not included yet: Langfuse tracing and automated answer scoring (Ragas).
+
+## Deployment (Vercel + Render + Neon)
+
+All deployment settings are environment variables; no code changes are needed.
+
+**1. Neon (database).** Create a project, copy the connection string, then load the data from your computer:
+
+    # backend/.env
+    DATABASE_URL=postgresql://user:pass@ep-xxxx.neon.tech/neondb?sslmode=require
+    .\.venv\Scripts\python -m scripts.setup_database
+
+**2. Render (API).** New > Blueprint, pointing at this repo (uses `render.yaml`), or create a Web Service manually with root directory `backend`, build `pip install -r requirements.txt`, start `uvicorn app.main:app --host 0.0.0.0 --port $PORT`. Set the environment variables: `DATABASE_URL`, `GEMINI_API_KEY`, `PINECONE_API_KEY`, `PINECONE_INDEX`, and `CORS_ORIGINS` (your Vercel URL, no trailing slash). Render's free plan sleeps when idle, so the first request is slow.
+
+**3. Vercel (frontend).** Import the repo with root directory `frontend`. Set `VITE_API_URL` to the Render URL (e.g. `https://plant-assistant-api.onrender.com`) and redeploy; Vite reads it at build time.
+
+If you change the Vercel domain, update `CORS_ORIGINS` on Render. Use `CORS_ORIGIN_REGEX` to allow preview deployments.
+
+## Alternative: one server, one port
+
+FastAPI can serve the built frontend itself (no Vercel, no CORS, no `VITE_API_URL`):
+
+    cd frontend; npm install; npm run build
+    cd ../backend; $env:SERVE_FRONTEND="true"; .\.venv\Scripts\python -m uvicorn app.main:app --port 8000
+
+Open http://localhost:8000. For Render, use `render.yaml` (New > Blueprint). Its build command installs the Python packages, then runs `npm ci && npm run build` in `frontend`, and `SERVE_FRONTEND=true` makes the API serve the result. Set `DATABASE_URL`, `GEMINI_API_KEY` and `PINECONE_API_KEY` in the dashboard; `CORS_ORIGINS` and `VITE_API_URL` are not needed. If the build log says `npm: command not found`, set the service's Node version via the `NODE_VERSION` env var, or commit `frontend/dist` and drop the npm part from the build command.

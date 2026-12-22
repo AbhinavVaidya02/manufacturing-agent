@@ -1,13 +1,13 @@
-# PostgreSQL for the project. Start with:  docker compose --env-file backend/.env up -d
+# PostgreSQL for the project. Start with:  docker compose up -d
 services:
   database:
     image: postgres:17
     environment:
-      POSTGRES_USER: ${DB_USER:-postgres}
-      POSTGRES_PASSWORD: ${DB_PASSWORD:-postgres}     # local development only
-      POSTGRES_DB: ${DB_NAME:-plant}
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres     # local development only
+      POSTGRES_DB: plant
     ports:
-      - "127.0.0.1:${DB_PORT:-5433}:5432"         # 5433 avoids clashing with a local PostgreSQL
+      - "127.0.0.1:5433:5432"         # 5433 avoids clashing with a local PostgreSQL
     volumes:
       - plant-db:/var/lib/postgresql/data
 

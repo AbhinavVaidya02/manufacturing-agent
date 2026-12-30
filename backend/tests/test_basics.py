@@ -63,10 +63,28 @@ def test_next_key_is_used_when_one_hits_its_limit(monkeypatch):
     monkeypatch.setattr(llm, "client_for", lambda key: key)
     llm.resting_until.clear()
 
-    def call(client):
+    def call(client, model):
         if client == "main":
             raise errors.APIError(429, {"error": {"message": "limit"}})
         return client
 
-    assert llm.with_fallback(call) == "spare"
+    assert llm.with_fallback(call, ("model-a",)) == "spare"
+    llm.resting_until.clear()
+
+
+def test_fallback_model_is_used_when_the_main_one_is_overloaded(monkeypatch):
+    monkeypatch.setattr(config, "GEMINI_KEYS", ["main"])
+    monkeypatch.setattr(llm, "client_for", lambda key: key)
+    llm.resting_until.clear()
+    tried = []
+
+    def call(client, model):
+        tried.append(model)
+        if model == "model-a":
+            raise errors.APIError(503, {"error": {"message": "overloaded"}})
+        return model
+
+    assert llm.with_fallback(call, ("model-a", "model-b"), wait_seconds=0) == "model-b"
+    assert llm.with_fallback(call, ("model-a", "model-b"), wait_seconds=0) == "model-b"
+    assert tried == ["model-a", "model-b", "model-b"]     # the resting model is skipped
     llm.resting_until.clear()

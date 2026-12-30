@@ -78,7 +78,7 @@ Open http://localhost:5173
 
 ## Gemini fallback keys
 
-`GEMINI_API_KEY` is used first. If it hits a limit or fails, the next key is tried and the failed one rests for a minute. See `backend/app/llm.py`.
+`GEMINI_API_KEY` is used first. If it hits a limit or fails, the next key is tried and the failed one rests for a minute. If every key fails on a model (for example, 503 when it is overloaded), the fallback model (`ANSWER_FALLBACK_MODEL` or `ROUTER_FALLBACK_MODEL`) is tried. See `backend/app/llm.py`.
 
 Gemini counts limits per Google **project**, so fallback keys from the same project add nothing. Check Google's terms before using several free projects this way. A paid key is the other option.
 

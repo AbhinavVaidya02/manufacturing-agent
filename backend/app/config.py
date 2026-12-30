@@ -30,6 +30,9 @@ GEMINI_KEYS = [
 ]
 ANSWER_MODEL = os.getenv("ANSWER_MODEL", "gemini-3.8-flash")        # SQL and answers
 ROUTER_MODEL = os.getenv("ROUTER_MODEL", "gemini-3.5-flash-lite")   # small, cheap job
+# Used when the model above is overloaded or out of quota.
+ANSWER_FALLBACK_MODEL = os.getenv("ANSWER_FALLBACK_MODEL", "gemini-3.5-flash-lite")
+ROUTER_FALLBACK_MODEL = os.getenv("ROUTER_FALLBACK_MODEL", "gemini-3.1-flash-lite")
 EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "gemini-embedding-2")
 EMBEDDING_SIZE = 768
 
